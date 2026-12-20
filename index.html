@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Pereira · Desenvolvedor Fullstack</title>
+  <meta name="description" content="Daniel Pereira, desenvolvedor fullstack (React, Angular, TypeScript, Java, Kotlin). Currículo e projetos freelance.">
+  <meta property="og:title" content="Daniel Pereira · Desenvolvedor Fullstack">
+  <meta property="og:description" content="React, Angular, TypeScript, Java e Kotlin. Currículo e projetos freelance.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zkros.github.io/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f4fd1'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='white'>DP</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search).get('lang');
+      var s = null; try { s = localStorage.getItem('lang'); } catch (e) {}
+      var nav = (navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+      var l = (p === 'en' || p === 'pt') ? p : (s === 'en' || s === 'pt') ? s : nav;
+      document.documentElement.setAttribute('data-lang', l);
+      document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+    })();
+  </script>
+</head>
+<body>
+  <nav class="topbar" aria-label="Idioma e downloads">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top">DP</a>
+      <div class="topbar__actions">
+        <a class="btn btn--ghost" href="curriculo-daniel-pereira.pdf" download lang="pt-BR">Baixar PDF</a>
+        <a class="btn btn--ghost" href="resume-daniel-pereira.pdf" download lang="en">Download PDF</a>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-set-lang="pt" aria-label="Português">PT</button>
+          <button type="button" data-set-lang="en" aria-label="English">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <h1>Daniel Pereira</h1>
+      <p class="hero__role">
+        <span lang="pt-BR">Desenvolvedor Fullstack</span><span lang="en">Fullstack Developer</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>React · Angular · TypeScript · Java · Kotlin</span>
+      </p>
+      <p class="hero__meta">
+        <span lang="pt-BR">Espírito Santo, Brasil · Trabalho remoto</span><span lang="en">Espírito Santo, Brazil · Remote</span>
+      </p>
+      <ul class="contacts">
+        <li><a href="mailto:danielsilva25@live.com">danielsilva25@live.com</a></li>
+        <li><a href="https://www.linkedin.com/in/daniel-pereira-live" target="_blank" rel="noopener">linkedin.com/in/daniel-pereira-live</a></li>
+        <li><a href="https://github.com/ZKros" target="_blank" rel="noopener">github.com/ZKros</a></li>
+        <li class="print-only"><a href="https://zkros.github.io/">zkros.github.io</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- ===================== PORTUGUÊS ===================== -->
+    <article lang="pt-BR">
+      <section>
+        <h2>Resumo</h2>
+        <p>Desenvolvedor de software com mais de 4 anos de experiência em sistemas web em produção, atuando com React, Angular e TypeScript no frontend e Java, Kotlin e Node no backend. Experiência com APIs REST, Docker, Kafka, Redis e PostgreSQL, gestão de incidentes em produção e revisão de código. Uso ferramentas de IA de forma estratégica para acelerar implementação, debugging e code review, com foco em boas práticas e código fácil de manter.</p>
+      </section>
+
+      <section class="services no-print">
+        <h2>Freelance</h2>
+        <p class="lead">Disponível para projetos pontuais e demandas terceirizadas.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Manutenção e evolução</h3>
+            <p>Correção de bugs, refatoração e novas funcionalidades em sistemas React ou Angular já existentes, inclusive legados.</p>
+          </div>
+          <div class="card">
+            <h3>Sistemas internos e painéis</h3>
+            <p>Painéis administrativos e sistemas sob medida, do frontend ao banco de dados.</p>
+          </div>
+          <div class="card">
+            <h3>Relatórios e integrações</h3>
+            <p>Relatórios exportáveis em Excel, CSV e PDF e integração com APIs de terceiros.</p>
+          </div>
+        </div>
+        <p><a class="btn" href="mailto:danielsilva25@live.com?subject=Projeto%20freelance">Falar sobre um projeto</a></p>
+      </section>
+
+      <section>
+        <h2>Experiência profissional</h2>
+
+        <div class="job">
+          <div class="job__head">
+            <h3>Zapizi <span class="job__role">· Desenvolvedor de Software</span></h3>
+            <span class="job__date">jul. 2025 – atual · Remoto</span>
+          </div>
+          <ul>
+            <li>Desenvolvimento de funcionalidades ponta a ponta (fullstack) com React no frontend e TypeScript no backend.</li>
+            <li>Responsável pela fila de incidentes, garantindo a estabilidade do sistema em produção e o SLA de atendimento.</li>
+            <li>Atuação em todo o portfólio de projetos da empresa com melhorias contínuas, refatoração e correção de bugs.</li>
+            <li>Revisão ativa de Pull Requests no Bitbucket, promovendo consistência de código e boas práticas.</li>
+            <li>Uso de Docker para conteinerização, Kafka para mensageria assíncrona e Redis como camada de cache.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job__head">
+            <h3>Quality Automação <span class="job__role">· Desenvolvedor de Software</span></h3>
+            <span class="job__date">jun. 2022 – fev. 2025</span>
+          </div>
+          <ul>
+            <li>Interfaces responsivas e componentes reutilizáveis em Angular e SCSS, com gerenciamento de estado via RxJS e NgRx.</li>
+            <li>Integração de APIs RESTful em tempo real e otimização de performance com lazy loading e compressão de requisições.</li>
+            <li>Backend orientado a objetos em Java e Kotlin, incluindo relatórios exportáveis customizados (CSV, Excel, PDF).</li>
+            <li>Testes unitários com Jasmine e Karma, usando Git e Jira no fluxo de trabalho diário.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Uso de IA no trabalho</h2>
+        <ul>
+          <li><strong>Desenvolvimento:</strong> assistentes de IA generativa para acelerar a escrita de código limpo, componentes e funcionalidades em React e TypeScript.</li>
+          <li><strong>Debugging:</strong> modelos de linguagem para análise de logs, rastreamento de falhas e diagnóstico rápido de incidentes em produção.</li>
+          <li><strong>Code review:</strong> pré-análise de Pull Requests com IA para identificar inconsistências lógicas e cenários de risco antes do deploy.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Habilidades técnicas</h2>
+        <dl class="skills">
+          <dt>Linguagens</dt><dd>TypeScript, JavaScript, Java, Kotlin, HTML, CSS</dd>
+          <dt>Frameworks</dt><dd>React, Angular, Spring Boot, Svelte, RxJS, NgRx</dd>
+          <dt>Bancos de dados</dt><dd>PostgreSQL, Redis</dd>
+          <dt>Ferramentas</dt><dd>Docker, Kafka, Git, GitHub, Bitbucket, Jira, Postman, Insomnia</dd>
+          <dt>Testes</dt><dd>Jasmine, Karma, testes unitários e de integração</dd>
+          <dt>Idiomas</dt><dd>Português (nativo), Inglês (intermediário)</dd>
+        </dl>
+      </section>
+
+      <section class="two-col">
+        <div>
+          <h2>Formação</h2>
+          <p><strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong><br>
+          Universidade Centro Leste (UCL) · Serra, ES · 2024</p>
+        </div>
+        <div>
+          <h2>Certificações</h2>
+          <ul class="plain">
+            <li>Clean Code na Prática (Udemy) · 2023</li>
+            <li>SOLID: os 5 princípios da POO (Udemy) · 2024</li>
+            <li>PostgreSQL do básico ao avançado (Udemy) · 2022</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <article lang="en">
+      <section>
+        <h2>Summary</h2>
+        <p>Software developer with 4+ years of experience building and maintaining web systems in production, working with React, Angular and TypeScript on the frontend and Java, Kotlin and Node on the backend. Hands-on with REST APIs, Docker, Kafka, Redis and PostgreSQL, production incident management and code review. I use AI tools strategically to speed up implementation, debugging and code review, with a strong focus on best practices and maintainable code.</p>
+      </section>
+
+      <section class="services no-print">
+        <h2>Freelance</h2>
+        <p class="lead">Available for short-term projects and outsourced work.</p>
+        <div class="cards">
+          <div class="card">
+            <h3>Maintenance &amp; evolution</h3>
+            <p>Bug fixing, refactoring and new features for existing React or Angular systems, including legacy code.</p>
+          </div>
+          <div class="card">
+            <h3>Internal tools &amp; dashboards</h3>
+            <p>Admin dashboards and custom business systems, from frontend to database.</p>
+          </div>
+          <div class="card">
+            <h3>Reports &amp; integrations</h3>
+            <p>Exportable reports in Excel, CSV and PDF, and third-party API integrations.</p>
+          </div>
+        </div>
+        <p><a class="btn" href="mailto:danielsilva25@live.com?subject=Freelance%20project">Talk about a project</a></p>
+      </section>
+
+      <section>
+        <h2>Experience</h2>
+
+        <div class="job">
+          <div class="job__head">
+            <h3>Zapizi <span class="job__role">· Software Developer</span></h3>
+            <span class="job__date">Jul 2025 – Present · Remote</span>
+          </div>
+          <ul>
+            <li>Build end-to-end (fullstack) features with React on the frontend and TypeScript on the backend.</li>
+            <li>Own the incident queue, keeping the production system stable and within the support SLA.</li>
+            <li>Work across the company's entire project portfolio on continuous improvements, refactoring and bug fixes.</li>
+            <li>Actively review Pull Requests on Bitbucket, promoting code consistency, knowledge sharing and best practices.</li>
+            <li>Use Docker for containerization, Kafka for asynchronous messaging and Redis as a caching layer.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job__head">
+            <h3>Quality Automação <span class="job__role">· Software Developer</span></h3>
+            <span class="job__date">Jun 2022 – Feb 2025</span>
+          </div>
+          <ul>
+            <li>Built responsive interfaces and reusable components with Angular and SCSS, managing state with RxJS and NgRx.</li>
+            <li>Integrated real-time RESTful APIs and improved frontend performance with lazy loading and request compression.</li>
+            <li>Developed object-oriented backends in Java and Kotlin, including custom exportable reports (CSV, Excel, PDF).</li>
+            <li>Wrote unit tests with Jasmine and Karma, using Git and Jira in the daily workflow.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>AI at work</h2>
+        <ul>
+          <li><strong>Development:</strong> generative AI assistants to speed up writing clean code, components and features in React and TypeScript.</li>
+          <li><strong>Debugging:</strong> language models for log analysis, failure tracing and fast diagnosis of production incidents.</li>
+          <li><strong>Code review:</strong> AI-assisted pre-review of Pull Requests to catch logic inconsistencies and risky scenarios before deploy.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Technical skills</h2>
+        <dl class="skills">
+          <dt>Languages</dt><dd>TypeScript, JavaScript, Java, Kotlin, HTML, CSS</dd>
+          <dt>Frameworks</dt><dd>React, Angular, Spring Boot, Svelte, RxJS, NgRx</dd>
+          <dt>Databases</dt><dd>PostgreSQL, Redis</dd>
+          <dt>Tools</dt><dd>Docker, Kafka, Git, GitHub, Bitbucket, Jira, Postman, Insomnia</dd>
+          <dt>Testing</dt><dd>Jasmine, Karma, unit and integration testing</dd>
+          <dt>Languages spoken</dt><dd>Portuguese (native), English (intermediate)</dd>
+        </dl>
+      </section>
+
+      <section class="two-col">
+        <div>
+          <h2>Education</h2>
+          <p><strong>Associate Degree in Systems Analysis and Development</strong><br>
+          Universidade Centro Leste (UCL) · Serra, Brazil · 2024</p>
+        </div>
+        <div>
+          <h2>Certifications</h2>
+          <ul class="plain">
+            <li>Clean Code in Practice (Udemy) · 2023</li>
+            <li>SOLID: the 5 OOP principles (Udemy) · 2024</li>
+            <li>Complete PostgreSQL, beginner to advanced (Udemy) · 2022</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="wrap">
+      <span lang="pt-BR">Atualizado em dezembro de 2026</span><span lang="en">Last updated December 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var l = b.getAttribute('data-set-lang');
+        document.documentElement.setAttribute('data-lang', l);
+        document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+        try { localStorage.setItem('lang', l); } catch (e) {}
+        var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u);
+      });
+    });
+  </script>
+</body>
+</html>
