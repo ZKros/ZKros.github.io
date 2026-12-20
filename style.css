@@ -160,3 +160,4 @@ ul.plain { list-style: none; padding: 0; }
 .project .links { font-weight: 600; }
 @media (max-width: 720px) { .project { grid-template-columns: 1fr; } }
 @media print { .project img { display: none; } .project { grid-template-columns: 1fr; } }
+.project + .project { margin-top: 24px; }
