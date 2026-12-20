@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daniel Pereira · Desenvolvedor Fullstack</title>
-  <meta name="description" content="Daniel Pereira, desenvolvedor fullstack (React, Angular, TypeScript, Java, Kotlin). Currículo e projetos freelance.">
+  <meta name="description" content="Daniel Pereira, desenvolvedor fullstack com foco em backend (Node.js, NestJS, TypeScript, React). Currículo e projetos freelance.">
   <meta property="og:title" content="Daniel Pereira · Desenvolvedor Fullstack">
-  <meta property="og:description" content="React, Angular, TypeScript, Java e Kotlin. Currículo e projetos freelance.">
+  <meta property="og:description" content="Node.js, NestJS, TypeScript e React. Currículo e projetos freelance.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zkros.github.io/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f4fd1'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='white'>DP</text></svg>">
@@ -41,9 +41,9 @@
     <div class="wrap">
       <h1>Daniel Pereira</h1>
       <p class="hero__role">
-        <span lang="pt-BR">Desenvolvedor Fullstack</span><span lang="en">Fullstack Developer</span>
+        <span lang="pt-BR">Desenvolvedor Fullstack (foco backend)</span><span lang="en">Fullstack Developer (backend focus)</span>
         <span class="dot" aria-hidden="true">·</span>
-        <span>React · Angular · TypeScript · Java · Kotlin</span>
+        <span>Node.js · NestJS · TypeScript · React</span>
       </p>
       <p class="hero__meta">
         <span lang="pt-BR">Espírito Santo, Brasil · Trabalho remoto</span><span lang="en">Espírito Santo, Brazil · Remote</span>
@@ -63,7 +63,7 @@
     <article lang="pt-BR">
       <section>
         <h2>Resumo</h2>
-        <p>Desenvolvedor de software com mais de 4 anos de experiência em sistemas web em produção, atuando com React, Angular e TypeScript no frontend e Java, Kotlin e Node no backend. Experiência com APIs REST, Docker, Kafka, Redis e PostgreSQL, gestão de incidentes em produção e revisão de código. Uso ferramentas de IA de forma estratégica para acelerar implementação, debugging e code review, com foco em boas práticas e código fácil de manter.</p>
+        <p>Desenvolvedor Fullstack com foco em backend e 4 anos de experiência, atualmente focado em <strong>Node.js, NestJS e TypeScript</strong> em uma plataforma de <strong>meios de pagamento</strong> com arquitetura de microsserviços. Atuo em integrações com adquirentes (Zoop, EFI/PIX, Paytime), <strong>conciliação financeira</strong>, estornos e transferências, com foco em confiabilidade: <strong>idempotência, filas com retry e DLQ, locks distribuídos e cache com Redis</strong>, mensageria com <strong>Kafka</strong> e processamento em segundo plano com <strong>BullMQ</strong>. Também tenho experiência com PostgreSQL, Docker, CI/CD com Jenkins e frontend em React e Angular.</p>
       </section>
 
       <section class="services no-print">
@@ -113,15 +113,18 @@
 
         <div class="job">
           <div class="job__head">
-            <h3>Zapizi <span class="job__role">· Desenvolvedor de Software</span></h3>
+            <h3>Zapizi <span class="job__role">· Desenvolvedor de Software (foco backend), fintech / meios de pagamento</span></h3>
             <span class="job__date">jul. 2025 – atual · Remoto</span>
           </div>
           <ul>
-            <li>Desenvolvimento de funcionalidades ponta a ponta (fullstack) com React no frontend e TypeScript no backend.</li>
-            <li>Responsável pela fila de incidentes, garantindo a estabilidade do sistema em produção e o SLA de atendimento.</li>
-            <li>Atuação em todo o portfólio de projetos da empresa com melhorias contínuas, refatoração e correção de bugs.</li>
-            <li>Revisão ativa de Pull Requests no Bitbucket, promovendo consistência de código e boas práticas.</li>
-            <li>Uso de Docker para conteinerização, Kafka para mensageria assíncrona e Redis como camada de cache.</li>
+            <li>Entreguei mais de <strong>1.000 commits e 300+ tarefas</strong> em 2 monorepos com <strong>15+ microsserviços NestJS/Node.js</strong> (pagamentos, extrato, antifraude, acesso, telemetria e data warehouse) de uma plataforma de meios de pagamento em produção, sendo o segundo maior contribuidor do produto principal.</li>
+            <li>Desenvolvi do zero o <strong>serviço de conciliação financeira</strong> (NestJS + BullMQ) que concilia as transações de <strong>3 adquirentes</strong> (Zoop, EFI/PIX e Paytime), vinculando automaticamente a grande maioria delas às vendas sem intervenção manual, com sincronização incremental por cursor, upserts em lote e orquestração diária.</li>
+            <li>Implementei a <strong>fila diária de confirmação de transferências</strong> com retentativas agendadas, <strong>Dead Letter Queue</strong> e <strong>lock distribuído com Redis</strong>, que confirma automaticamente quase todas as transferências e deixa só exceções para tratamento manual.</li>
+            <li>Corrigi uma <strong>condição de corrida em estornos</strong> quando a publicação no Kafka falhava, garantindo <strong>idempotência</strong>, e criei a verificação automática de consistência entre os pagamentos do adquirente e as vendas internas (cron horário, paginação por cursor, deduplicação de alertas no Redis).</li>
+            <li>Fui o principal contribuidor do <strong>API Gateway</strong> (NestJS) que centralizou as operações de escrita de <strong>7 microsserviços</strong>: autenticação por token + 2FA, auditoria e execução em lote em segundo plano (BullMQ).</li>
+            <li>Otimizei performance com <strong>cache-aside no Redis</strong> nas intenções de pagamento, índices parciais e consultas por faixa no PostgreSQL, e escrevi <strong>~95 migrations</strong> com práticas seguras para produção (lock_timeout, índices CONCURRENTLY).</li>
+            <li>Criei <strong>~400 arquivos de testes</strong> automatizados (Jest/Vitest), revisei Pull Requests no Bitbucket e assumi a <strong>fila de incidentes de produção</strong>, garantindo o SLA de atendimento.</li>
+            <li>Também atuei no frontend em React (filtros avançados, paginação no servidor, estorno de vendas e dashboards) e em pipelines de CI/CD com Jenkins e Docker.</li>
           </ul>
         </div>
 
@@ -131,10 +134,11 @@
             <span class="job__date">jun. 2022 – fev. 2025</span>
           </div>
           <ul>
-            <li>Interfaces responsivas e componentes reutilizáveis em Angular e SCSS, com gerenciamento de estado via RxJS e NgRx.</li>
-            <li>Integração de APIs RESTful em tempo real e otimização de performance com lazy loading e compressão de requisições.</li>
-            <li>Backend orientado a objetos em Java e Kotlin, incluindo relatórios exportáveis customizados (CSV, Excel, PDF).</li>
-            <li>Testes unitários com Jasmine e Karma, usando Git e Jira no fluxo de trabalho diário.</li>
+            <li>Desenvolvi aplicações full stack com <strong>Java, Kotlin e Spring Boot</strong> no back-end e Angular no front-end, em sistemas usados por <strong>centenas de postos de gasolina</strong> em todo o Brasil, alguns com milhares de usuários.</li>
+            <li><strong>Conduzi do início ao fim a migração de uma API não RESTful para RESTful</strong>, criei módulos e endpoints com <strong>PostgreSQL</strong> e desenvolvi relatórios exportáveis customizados (CSV, Excel, PDF).</li>
+            <li>Integrei APIs RESTful em tempo real e otimizei a performance do front-end com lazy loading e compressão de requisições.</li>
+            <li>Construí interfaces e componentes reutilizáveis em Angular, SCSS, RxJS e NgRx.</li>
+            <li>Garanti a qualidade com testes unitários (Jasmine e Karma), usando Git e Jira no dia a dia.</li>
           </ul>
         </div>
       </section>
@@ -142,20 +146,20 @@
       <section>
         <h2>Uso de IA no trabalho</h2>
         <ul>
-          <li><strong>Desenvolvimento:</strong> assistentes de IA generativa para acelerar a escrita de código limpo, componentes e funcionalidades em React e TypeScript.</li>
-          <li><strong>Debugging:</strong> modelos de linguagem para análise de logs, rastreamento de falhas e diagnóstico rápido de incidentes em produção.</li>
-          <li><strong>Code review:</strong> pré-análise de Pull Requests com IA para identificar inconsistências lógicas e cenários de risco antes do deploy.</li>
+          <li><strong>Desenvolvimento:</strong> uso diário de assistentes de IA (agentes de código) para implementar serviços e funcionalidades em Node.js/NestJS, mantendo documentação de contexto (AGENTS.md) para os agentes.</li>
+          <li><strong>Incidentes e revisão:</strong> análise de logs, diagnóstico de falhas em produção e pré-revisão de Pull Requests com IA, identificando riscos antes do deploy.</li>
         </ul>
       </section>
 
       <section>
         <h2>Habilidades técnicas</h2>
         <dl class="skills">
-          <dt>Linguagens</dt><dd>TypeScript, JavaScript, Java, Kotlin, HTML, CSS</dd>
-          <dt>Frameworks</dt><dd>React, Angular, Spring Boot, Svelte, RxJS, NgRx</dd>
-          <dt>Bancos de dados</dt><dd>PostgreSQL, Redis</dd>
-          <dt>Ferramentas</dt><dd>Docker, Kafka, Git, GitHub, Bitbucket, Jira, Postman, Insomnia</dd>
-          <dt>Testes</dt><dd>Jasmine, Karma, testes unitários e de integração</dd>
+          <dt>Backend</dt><dd>Node.js, NestJS, TypeScript, Express, TypeORM, Java, Kotlin, Spring Boot, APIs REST e microsserviços</dd>
+          <dt>Mensageria e filas</dt><dd>Kafka, BullMQ, Redis (cache e locks distribuídos), retry/DLQ e idempotência</dd>
+          <dt>Bancos de dados</dt><dd>PostgreSQL (índices, migrations com Flyway, réplica de leitura) e Redis</dd>
+          <dt>DevOps e ferramentas</dt><dd>Docker, Docker Compose, Jenkins (CI/CD), Kong, Git, Bitbucket, Jira, Postman, Insomnia</dd>
+          <dt>Testes</dt><dd>Jest, Vitest, Jasmine, Karma, testes unitários e de integração</dd>
+          <dt>Frontend</dt><dd>React, Angular, Svelte, Tailwind, Material UI</dd>
           <dt>Idiomas</dt><dd>Português (nativo), Inglês (intermediário)</dd>
         </dl>
       </section>
@@ -181,7 +185,7 @@
     <article lang="en">
       <section>
         <h2>Summary</h2>
-        <p>Software developer with 4+ years of experience building and maintaining web systems in production, working with React, Angular and TypeScript on the frontend and Java, Kotlin and Node on the backend. Hands-on with REST APIs, Docker, Kafka, Redis and PostgreSQL, production incident management and code review. I use AI tools strategically to speed up implementation, debugging and code review, with a strong focus on best practices and maintainable code.</p>
+        <p>Fullstack Developer with a backend focus and 4 years of experience, currently focused on <strong>Node.js, NestJS and TypeScript</strong> on a <strong>payments platform</strong> built on microservices. I work on acquirer integrations (Zoop, EFI/PIX, Paytime), <strong>financial reconciliation</strong>, refunds and transfers, with a focus on reliability: <strong>idempotency, queues with retry and DLQ, distributed locks and Redis caching</strong>, messaging with <strong>Kafka</strong> and background processing with <strong>BullMQ</strong>. I also have experience with PostgreSQL, Docker, CI/CD with Jenkins and frontend work in React and Angular.</p>
       </section>
 
       <section class="services no-print">
@@ -231,15 +235,18 @@
 
         <div class="job">
           <div class="job__head">
-            <h3>Zapizi <span class="job__role">· Software Developer</span></h3>
+            <h3>Zapizi <span class="job__role">· Software Developer (backend focus), fintech / payments</span></h3>
             <span class="job__date">Jul 2025 – Present · Remote</span>
           </div>
           <ul>
-            <li>Build end-to-end (fullstack) features with React on the frontend and TypeScript on the backend.</li>
-            <li>Own the incident queue, keeping the production system stable and within the support SLA.</li>
-            <li>Work across the company's entire project portfolio on continuous improvements, refactoring and bug fixes.</li>
-            <li>Actively review Pull Requests on Bitbucket, promoting code consistency, knowledge sharing and best practices.</li>
-            <li>Use Docker for containerization, Kafka for asynchronous messaging and Redis as a caching layer.</li>
+            <li>Delivered <strong>1,000+ commits and 300+ tasks</strong> across 2 monorepos with <strong>15+ NestJS/Node.js microservices</strong> (payments, statements, anti-fraud, access, telemetry and data warehouse) on a platform handling payments in production, as the second-largest contributor to the core product.</li>
+            <li>Built from scratch the <strong>financial reconciliation service</strong> (NestJS + BullMQ) that reconciles transactions from <strong>3 acquirers</strong> (Zoop, EFI/PIX and Paytime), automatically matching the vast majority of them to sales with no manual work, using incremental cursor-based sync, batch upserts and daily orchestration.</li>
+            <li>Implemented the <strong>daily transfer confirmation queue</strong> with scheduled retries, a <strong>Dead Letter Queue</strong> and a <strong>Redis distributed lock</strong>, which confirms almost all transfers automatically and leaves only exceptions for manual handling.</li>
+            <li>Fixed a <strong>race condition in refunds</strong> when publishing to Kafka failed, ensuring <strong>idempotency</strong>, and built an automated consistency check between acquirer payments and internal sales (hourly cron, cursor pagination, alert deduplication in Redis).</li>
+            <li>Main contributor to the <strong>API Gateway</strong> (NestJS) that centralized write operations for <strong>7 microservices</strong>: token authentication + 2FA, auditing and background batch execution (BullMQ).</li>
+            <li>Improved performance with <strong>Redis cache-aside</strong> for payment intents, partial indexes and range queries in PostgreSQL, and wrote <strong>~95 migrations</strong> using production-safe practices (lock_timeout, CONCURRENTLY indexes).</li>
+            <li>Wrote <strong>~400 automated test files</strong> (Jest/Vitest), reviewed Pull Requests on Bitbucket and owned the <strong>production incident queue</strong>, meeting the response SLA.</li>
+            <li>Also worked on the React frontend (advanced filters, server-side pagination, sale refunds and dashboards) and on CI/CD pipelines with Jenkins and Docker.</li>
           </ul>
         </div>
 
@@ -249,10 +256,11 @@
             <span class="job__date">Jun 2022 – Feb 2025</span>
           </div>
           <ul>
-            <li>Built responsive interfaces and reusable components with Angular and SCSS, managing state with RxJS and NgRx.</li>
+            <li>Built full stack applications with <strong>Java, Kotlin and Spring Boot</strong> on the backend and Angular on the frontend, for systems used by <strong>hundreds of gas stations</strong> across Brazil, some with thousands of users.</li>
+            <li><strong>Led end to end the migration of a non-RESTful API to RESTful</strong>, built modules and endpoints with <strong>PostgreSQL</strong> and developed custom exportable reports (CSV, Excel, PDF).</li>
             <li>Integrated real-time RESTful APIs and improved frontend performance with lazy loading and request compression.</li>
-            <li>Developed object-oriented backends in Java and Kotlin, including custom exportable reports (CSV, Excel, PDF).</li>
-            <li>Wrote unit tests with Jasmine and Karma, using Git and Jira in the daily workflow.</li>
+            <li>Built reusable interfaces and components with Angular, SCSS, RxJS and NgRx.</li>
+            <li>Ensured quality with unit tests (Jasmine and Karma), using Git and Jira day to day.</li>
           </ul>
         </div>
       </section>
@@ -260,20 +268,20 @@
       <section>
         <h2>AI at work</h2>
         <ul>
-          <li><strong>Development:</strong> generative AI assistants to speed up writing clean code, components and features in React and TypeScript.</li>
-          <li><strong>Debugging:</strong> language models for log analysis, failure tracing and fast diagnosis of production incidents.</li>
-          <li><strong>Code review:</strong> AI-assisted pre-review of Pull Requests to catch logic inconsistencies and risky scenarios before deploy.</li>
+          <li><strong>Development:</strong> daily use of AI coding agents to implement services and features in Node.js/NestJS, maintaining context documentation (AGENTS.md) for the agents.</li>
+          <li><strong>Incidents and review:</strong> log analysis, production failure diagnosis and AI-assisted pre-review of Pull Requests, catching risks before deployment.</li>
         </ul>
       </section>
 
       <section>
         <h2>Technical skills</h2>
         <dl class="skills">
-          <dt>Languages</dt><dd>TypeScript, JavaScript, Java, Kotlin, HTML, CSS</dd>
-          <dt>Frameworks</dt><dd>React, Angular, Spring Boot, Svelte, RxJS, NgRx</dd>
-          <dt>Databases</dt><dd>PostgreSQL, Redis</dd>
-          <dt>Tools</dt><dd>Docker, Kafka, Git, GitHub, Bitbucket, Jira, Postman, Insomnia</dd>
-          <dt>Testing</dt><dd>Jasmine, Karma, unit and integration testing</dd>
+          <dt>Backend</dt><dd>Node.js, NestJS, TypeScript, Express, TypeORM, Java, Kotlin, Spring Boot, REST APIs and microservices</dd>
+          <dt>Messaging and queues</dt><dd>Kafka, BullMQ, Redis (caching and distributed locks), retry/DLQ and idempotency</dd>
+          <dt>Databases</dt><dd>PostgreSQL (indexes, Flyway migrations, read replicas) and Redis</dd>
+          <dt>DevOps and tools</dt><dd>Docker, Docker Compose, Jenkins (CI/CD), Kong, Git, Bitbucket, Jira, Postman, Insomnia</dd>
+          <dt>Testing</dt><dd>Jest, Vitest, Jasmine, Karma, unit and integration testing</dd>
+          <dt>Frontend</dt><dd>React, Angular, Svelte, Tailwind, Material UI</dd>
           <dt>Languages spoken</dt><dd>Portuguese (native), English (intermediate)</dd>
         </dl>
       </section>
