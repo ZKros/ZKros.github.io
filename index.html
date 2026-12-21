@@ -55,7 +55,7 @@
     <article lang="pt-BR">
       <section>
         <h2>Resumo</h2>
-        <p>Desenvolvedor Fullstack com foco em backend e 4 anos de experiência, atualmente focado em <strong>Node.js, NestJS e TypeScript</strong> em uma plataforma de <strong>meios de pagamento</strong> com arquitetura de microsserviços. Atuo em integrações com adquirentes (Zoop, EFI/PIX, Paytime), <strong>conciliação financeira</strong>, estornos e transferências, com foco em confiabilidade: <strong>idempotência, filas com retry e DLQ, locks distribuídos e cache com Redis</strong>, mensageria com <strong>Kafka</strong> e processamento em segundo plano com <strong>BullMQ</strong>. Também tenho experiência com PostgreSQL, Docker, CI/CD com Jenkins e frontend em React e Angular.</p>
+        <p>Desenvolvedor Fullstack com foco em backend e 4 anos de experiência, atualmente focado em <strong>Node.js, NestJS e TypeScript</strong> em uma plataforma de <strong>meios de pagamento</strong> com arquitetura de microsserviços. Atuo em integrações com adquirentes, <strong>conciliação financeira</strong>, estornos e transferências, com foco em confiabilidade: <strong>idempotência, filas com retry e DLQ, locks distribuídos e cache com Redis</strong>, mensageria com <strong>Kafka</strong> e processamento em segundo plano com <strong>BullMQ</strong>. Também tenho experiência com PostgreSQL, Docker, CI/CD com Jenkins e frontend em React e Angular.</p>
       </section>
 
       <section class="services no-print">
@@ -118,11 +118,11 @@
             <span class="job__date">jul. 2025 – atual · Remoto</span>
           </div>
           <ul>
-            <li>Entreguei mais de <strong>1.000 commits e 300+ tarefas</strong> em 2 monorepos com <strong>15+ microsserviços NestJS/Node.js</strong> (pagamentos, extrato, antifraude, acesso, telemetria e data warehouse) de uma plataforma de meios de pagamento em produção, sendo o segundo maior contribuidor do produto principal.</li>
-            <li>Desenvolvi do zero o <strong>serviço de conciliação financeira</strong> (NestJS + BullMQ) que concilia as transações de <strong>3 adquirentes</strong> (Zoop, EFI/PIX e Paytime), vinculando automaticamente a grande maioria delas às vendas sem intervenção manual, com sincronização incremental por cursor, upserts em lote e orquestração diária.</li>
+            <li>Desenvolvo e mantenho <strong>microsserviços NestJS/Node.js</strong> em produção, organizados em monorepos, numa plataforma de <strong>meios de pagamento</strong>.</li>
+            <li>Desenvolvi do zero o <strong>serviço de conciliação financeira</strong> (NestJS + BullMQ), que vincula automaticamente <strong>a grande maioria das transações às vendas</strong> sem intervenção manual, com sincronização incremental por cursor, upserts em lote e orquestração diária.</li>
             <li>Implementei a <strong>fila diária de confirmação de transferências</strong> com retentativas agendadas, <strong>Dead Letter Queue</strong> e <strong>lock distribuído com Redis</strong>, que confirma automaticamente quase todas as transferências e deixa só exceções para tratamento manual.</li>
-            <li>Corrigi uma <strong>condição de corrida em estornos</strong> quando a publicação no Kafka falhava, garantindo <strong>idempotência</strong>, e criei a verificação automática de consistência entre os pagamentos do adquirente e as vendas internas (cron horário, paginação por cursor, deduplicação de alertas no Redis).</li>
-            <li>Fui o principal contribuidor do <strong>API Gateway</strong> (NestJS) que centralizou as operações de escrita de <strong>7 microsserviços</strong>: autenticação por token + 2FA, auditoria e execução em lote em segundo plano (BullMQ).</li>
+            <li>Garanti <strong>idempotência</strong> em fluxos assíncronos com <strong>Kafka</strong> e criei a verificação automática de consistência entre os pagamentos e as vendas internas (cron horário, paginação por cursor, deduplicação de alertas no Redis).</li>
+            <li>Fui o principal contribuidor do <strong>API Gateway</strong> (NestJS) que centraliza as operações de escrita entre microsserviços, com autenticação, auditoria e execução em lote em segundo plano (BullMQ).</li>
             <li>Otimizei performance com <strong>cache-aside no Redis</strong> nas intenções de pagamento, índices parciais e consultas por faixa no PostgreSQL, e escrevi <strong>~95 migrations</strong> com práticas seguras para produção (lock_timeout, índices CONCURRENTLY).</li>
             <li>Criei <strong>~400 arquivos de testes</strong> automatizados (Jest/Vitest), revisei Pull Requests no Bitbucket e assumi a <strong>fila de incidentes de produção</strong>, garantindo o SLA de atendimento.</li>
             <li>Também atuei no frontend em React (filtros avançados, paginação no servidor, estorno de vendas e dashboards) e em pipelines de CI/CD com Jenkins e Docker.</li>
@@ -186,7 +186,7 @@
     <article lang="en">
       <section>
         <h2>Summary</h2>
-        <p>Fullstack Developer with a backend focus and 4 years of experience, currently focused on <strong>Node.js, NestJS and TypeScript</strong> on a <strong>payments platform</strong> built on microservices. I work on acquirer integrations (Zoop, EFI/PIX, Paytime), <strong>financial reconciliation</strong>, refunds and transfers, with a focus on reliability: <strong>idempotency, queues with retry and DLQ, distributed locks and Redis caching</strong>, messaging with <strong>Kafka</strong> and background processing with <strong>BullMQ</strong>. I also have experience with PostgreSQL, Docker, CI/CD with Jenkins and frontend work in React and Angular.</p>
+        <p>Fullstack Developer with a backend focus and 4 years of experience, currently focused on <strong>Node.js, NestJS and TypeScript</strong> on a <strong>payments platform</strong> built on microservices. I work on acquirer integrations, <strong>financial reconciliation</strong>, refunds and transfers, with a focus on reliability: <strong>idempotency, queues with retry and DLQ, distributed locks and Redis caching</strong>, messaging with <strong>Kafka</strong> and background processing with <strong>BullMQ</strong>. I also have experience with PostgreSQL, Docker, CI/CD with Jenkins and frontend work in React and Angular.</p>
       </section>
 
       <section class="services no-print">
@@ -249,11 +249,11 @@
             <span class="job__date">Jul 2025 – Present · Remote</span>
           </div>
           <ul>
-            <li>Delivered <strong>1,000+ commits and 300+ tasks</strong> across 2 monorepos with <strong>15+ NestJS/Node.js microservices</strong> (payments, statements, anti-fraud, access, telemetry and data warehouse) on a platform handling payments in production, as the second-largest contributor to the core product.</li>
-            <li>Built from scratch the <strong>financial reconciliation service</strong> (NestJS + BullMQ) that reconciles transactions from <strong>3 acquirers</strong> (Zoop, EFI/PIX and Paytime), automatically matching the vast majority of them to sales with no manual work, using incremental cursor-based sync, batch upserts and daily orchestration.</li>
+            <li>Build and maintain <strong>NestJS/Node.js microservices</strong> in production, organized in monorepos, on a <strong>payments platform</strong>.</li>
+            <li>Built from scratch the <strong>financial reconciliation service</strong> (NestJS + BullMQ), which automatically matches <strong>the vast majority of transactions to sales</strong> with no manual work, using incremental cursor-based sync, batch upserts and daily orchestration.</li>
             <li>Implemented the <strong>daily transfer confirmation queue</strong> with scheduled retries, a <strong>Dead Letter Queue</strong> and a <strong>Redis distributed lock</strong>, which confirms almost all transfers automatically and leaves only exceptions for manual handling.</li>
-            <li>Fixed a <strong>race condition in refunds</strong> when publishing to Kafka failed, ensuring <strong>idempotency</strong>, and built an automated consistency check between acquirer payments and internal sales (hourly cron, cursor pagination, alert deduplication in Redis).</li>
-            <li>Main contributor to the <strong>API Gateway</strong> (NestJS) that centralized write operations for <strong>7 microservices</strong>: token authentication + 2FA, auditing and background batch execution (BullMQ).</li>
+            <li>Ensured <strong>idempotency</strong> in asynchronous flows with <strong>Kafka</strong> and built an automated consistency check between payments and internal sales (hourly cron, cursor pagination, alert deduplication in Redis).</li>
+            <li>Main contributor to the <strong>API Gateway</strong> (NestJS) that centralizes write operations across microservices, with authentication, auditing and background batch execution (BullMQ).</li>
             <li>Improved performance with <strong>Redis cache-aside</strong> for payment intents, partial indexes and range queries in PostgreSQL, and wrote <strong>~95 migrations</strong> using production-safe practices (lock_timeout, CONCURRENTLY indexes).</li>
             <li>Wrote <strong>~400 automated test files</strong> (Jest/Vitest), reviewed Pull Requests on Bitbucket and owned the <strong>production incident queue</strong>, meeting the response SLA.</li>
             <li>Also worked on the React frontend (advanced filters, server-side pagination, sale refunds and dashboards) and on CI/CD pipelines with Jenkins and Docker.</li>
