@@ -2,6 +2,7 @@
 <html lang="pt-BR" data-lang="pt">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daniel Pereira · Desenvolvedor Fullstack</title>
   <meta name="description" content="Daniel Pereira, desenvolvedor fullstack com foco em backend (Node.js, NestJS, TypeScript, React). Currículo e projetos freelance.">
@@ -11,16 +12,7 @@
   <meta property="og:url" content="https://zkros.github.io/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f4fd1'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='white'>DP</text></svg>">
   <link rel="stylesheet" href="style.css">
-  <script>
-    (function () {
-      var p = new URLSearchParams(location.search).get('lang');
-      var s = null; try { s = localStorage.getItem('lang'); } catch (e) {}
-      var nav = (navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
-      var l = (p === 'en' || p === 'pt') ? p : (s === 'en' || s === 'pt') ? s : nav;
-      document.documentElement.setAttribute('data-lang', l);
-      document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
-    })();
-  </script>
+  <script src="idioma.js"></script>
 </head>
 <body>
   <nav class="topbar" aria-label="Idioma e downloads">
@@ -328,16 +320,5 @@
     </div>
   </footer>
 
-  <script>
-    document.querySelectorAll('[data-set-lang]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var l = b.getAttribute('data-set-lang');
-        document.documentElement.setAttribute('data-lang', l);
-        document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
-        try { localStorage.setItem('lang', l); } catch (e) {}
-        var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u);
-      });
-    });
-  </script>
 </body>
 </html>
